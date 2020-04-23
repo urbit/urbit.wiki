@@ -1,0 +1,1 @@
+The Urbit Knowledge Base is a place to document common stumbling blocks and their respective fixes.
