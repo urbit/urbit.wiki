@@ -1,4 +1,4 @@
-The first time you attempt to boot your ship with a new key with `./urbit ~sampel-palnet -k path/to/my-planet.key` you may run into this error:
+The first time you attempt to boot your ship with a new key with `./urbit -w ~sampel-palnet -k path/to/my-planet.key` you may run into this error:
 
 ```
 path/to/my-planet.key: Permission denied
@@ -21,4 +21,4 @@ Next, adjust the permissions on the file.
 sudo chmod -R a+rwx path/to/my-planet.key
 ```
 
-Now you can attempt to run `./urbit ~sampel-palnet -k path/to/my-planet.key` again.
+Now you can attempt to run `./urbit -w ~sampel-palnet -k path/to/my-planet.key` again.
