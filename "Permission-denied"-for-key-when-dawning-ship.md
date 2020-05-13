@@ -7,7 +7,7 @@ bail: fail
 ...
 ```
 
-This is a Unix file permission issue that is unrelated to Urbit. There are several different potential problems here, but they are generally solved by running a couple of simple commands.
+This is a Unix file permission issue that is unrelated to Urbit. There are several different potential problems here, but they are generally all solved by running a couple of simple commands.
 
 First, make sure your user owns the file. Here, <your-username> refers to the name you use to login to your account on the computer. Do not include the angle brackets.
 
